@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "DED-LSTM (Federated + XAI) — Chronic Disease Monitoring"
+authors:
+  - family-names: Sammangi
+    given-names: Krupa Sai
+license: MIT
+date-released: 2025-08-24
+version: "0.1.0"
